@@ -1,0 +1,13 @@
+1. Git init là gì ? 
+- Lệnh dùng để tạo repo ở máy local ( cá nhân )
+- Máy sẽ tạo 1 folder nháp để lưu nhiều tài liệu
+
+2. git add <file_name> là gì ? 
+- mang / lấy file từ vùng local / Working Directory vào vùng Staging Area.
+
+3. git add . là gì ? 
+- mang tất cả các file còn lại từ Working Directory / local  chưa được đưa vào Staging trước đó.
+
+4. git commit -m "message" là gì ? 
+- đánh version / hoặc đặt tên cho file chứa các file sẽ được commit vào Repository.
+

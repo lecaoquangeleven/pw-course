@@ -1,0 +1,12 @@
+Working Directory: 
+    - file2
+    - file3
+=> do 2 file này chỉ mới ở giai đoạn a. git init 
+
+Staging Area: không có file nào nằm ở vùng này 
+
+Repository: có file1 với tên version là "add file1" do đã chạy các lệnh:
+    a. git init 
+    b. git add file1
+    c. git commit -m " add file1 "
+    d. lệnh git commit -m " add file " không có ý nghĩa do chưa add file nào vào Staging trước đó.
