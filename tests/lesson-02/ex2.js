@@ -1,6 +1,7 @@
-const myName = " Alex " ;
-let myNameVar = " Nagi " ;
+let myName = " Alex " ;
+myName = " Nagi " ;
 
 console.log (myName) ;
-console.log (myNameVar) ;
+
+
 
